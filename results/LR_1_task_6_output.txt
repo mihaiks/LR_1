@@ -1,0 +1,70 @@
+==================================================
+SVM (RBF kernel)
+==================================================
+Training time  : 1.38 ms
+Prediction time: 0.34 ms
+Test set (20%):
+  Accuracy : 100.0 %
+  Precision: 100.0 %
+  Recall   : 100.0 %
+  F1       : 100.0 %
+Confusion matrix:
+[[20  0  0  0]
+ [ 0 17  0  0]
+ [ 0  0 24  0]
+ [ 0  0  0 19]]
+              precision    recall  f1-score   support
+
+         0.0      1.000     1.000     1.000        20
+         1.0      1.000     1.000     1.000        17
+         2.0      1.000     1.000     1.000        24
+         3.0      1.000     1.000     1.000        19
+
+    accuracy                          1.000        80
+   macro avg      1.000     1.000     1.000        80
+weighted avg      1.000     1.000     1.000        80
+
+Cross-validation (cv=3):
+  Accuracy : 99.75%
+  Precision: 99.76%
+  Recall   : 99.75%
+  F1       : 99.75%
+
+==================================================
+Naive Bayes
+==================================================
+Training time  : 1.16 ms
+Prediction time: 0.18 ms
+Test set (20%):
+  Accuracy : 100.0 %
+  Precision: 100.0 %
+  Recall   : 100.0 %
+  F1       : 100.0 %
+Confusion matrix:
+[[20  0  0  0]
+ [ 0 17  0  0]
+ [ 0  0 24  0]
+ [ 0  0  0 19]]
+              precision    recall  f1-score   support
+
+         0.0      1.000     1.000     1.000        20
+         1.0      1.000     1.000     1.000        17
+         2.0      1.000     1.000     1.000        24
+         3.0      1.000     1.000     1.000        19
+
+    accuracy                          1.000        80
+   macro avg      1.000     1.000     1.000        80
+weighted avg      1.000     1.000     1.000        80
+
+Cross-validation (cv=3):
+  Accuracy : 99.75%
+  Precision: 99.76%
+  Recall   : 99.75%
+  F1       : 99.75%
+
+Comparison (cross-validation, %):
+Model               Accuracy  Precision   Recall       F1
+SVM (RBF kernel)       99.75      99.76    99.75    99.75
+Naive Bayes            99.75      99.76    99.75    99.75
+SVM (RBF kernel) - misclassified points (index, x, true class): [(78, (5.35, 1.36), 2)]
+Naive Bayes - misclassified points (index, x, true class): [(78, (5.35, 1.36), 2)]
